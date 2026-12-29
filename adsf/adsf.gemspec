@@ -17,6 +17,7 @@ Gem::Specification.new do |s|
   s.required_ruby_version = '>= 2.5'
   s.add_dependency('rack', '>= 1.0.0', '< 4.0.0')
   s.add_dependency('rackup', '~> 2.1')
+  s.add_dependency('webrick')
 
   s.files                 = ['NEWS.md', 'README.md'] + Dir['bin/**/*'] + Dir['lib/**/*.rb']
   s.executables           = ['adsf']
